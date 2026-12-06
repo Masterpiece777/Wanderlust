@@ -18,6 +18,13 @@ The application is built using the **MEN Stack (MongoDB, Express.js, and Node.js
 - **Flash Messages:** Display success and error notifications.
 - **Responsive UI:** Responsive user interface using Bootstrap 5.
 
+- ### 🔍 Search Feature
+The website has a search bar in the navbar to help users quickly find listings.
+- Users can search by **Title, Location, or Country** (e.g. `Jaipur`, `Udaipur`, `India`)
+- The search is **case-insensitive**, so `jaipur` and `Jaipur` give the same result.
+- The search only filters listings that are **already present in the website's database**.
+- If a destination is not added to the website, it will not appear in the search results.
+
 ## 🛠️ Tech Stack
 
 ### Frontend
