@@ -17,6 +17,8 @@ module.exports.index = async (req, res) => {
   } else {
     allListings = await Listing.find({});
   }
+  res.render("listings/index.ejs", { allListings });
+};
 
 
 module.exports.renderNewForm = (req, res) => {
